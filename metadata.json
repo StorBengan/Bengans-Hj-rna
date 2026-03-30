@@ -1,0 +1,5 @@
+{
+  "name": "Brain Explorer 3D",
+  "description": "An interactive 3D brain visualization tool that allows users to explore different brain regions and their functions.",
+  "requestFramePermissions": []
+}
